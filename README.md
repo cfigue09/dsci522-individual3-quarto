@@ -1,5 +1,7 @@
 ## DSCI 522 individual assignment: reproducible reports with Quarto (R)
 
+**Rendered report (GitHub Pages):** <https://cfigue09.github.io/dsci522-individual3-quarto/>
+
 This is the template repository
 for the individual assignment on Quarto reproducible reports
 in DSCI 522 (Data Science Workflows).

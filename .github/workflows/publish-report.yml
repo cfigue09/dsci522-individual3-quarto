@@ -1,0 +1,3 @@
+cd ~/Documents/MDS/block_3/week_3/522/dsci522-individual3-quarto
+pbpaste > .github/workflows/publish-report.yml
+head -1 .github/workflows/publish-report.yml
